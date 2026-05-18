@@ -1,0 +1,10 @@
+body{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000012, #808080, #e5e5e5,#808080, #000012);
+}
+h1{
+  margin: 0;
+}
