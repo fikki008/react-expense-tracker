@@ -28,7 +28,7 @@ button{
   cursor: pointer;
 }
 button:hover{
-  
+  background-color:  #e5e5e5;
 }
 .delete-btn{
   margin-left: 20px;
